@@ -1,7 +1,7 @@
 {
   "courseId": "ME377_SP27",
   "courseTitle": "ME 377 — Vehicle Dynamics & Motorsport Engineering (SP27)",
-  "exportedAt": "2026-12-08T16:31:44.530Z",
+  "exportedAt": "2026-12-08T16:37:36.183Z",
   "iframePresets": [
     {
       "id": "preset-me377",
@@ -276,7 +276,7 @@
                       "y": 54,
                       "w": 1170,
                       "h": 600,
-                      "content": "# Engineering Decision Scenarios\n\n### Scenario 1: Off-Season Vehicle Design Trade-off\nYou're an engineer on a race team designing next year's car. You are considering an engine that has **10% more peak power** and weighs **5% less** than last year's car. However, it is **4 inches wider**.\n- *Question:* Is this a good choice? How do mass, power, and track width / aero drag interact?\n\n### Scenario 2: In-Season Trackside Setup\nIt's the middle of the racing season at a race. Your driver comes off the track after qualifying and is having trouble getting comfortable. They are **0.5 seconds off pole position**.\n- *Question:* What do you change?\n\n### What Tools Will We Use?\n- **Analyzing telemetry data from real cars** (GPS latitude/longitude, longitudinal accel $a_x$, lateral accel $a_y$, speed vs. track station $s$)\n- **Mathematical models of vehicle behavior** + **ME 377 Webots Custom Simulator**"
+                      "content": "# Engineering Decision Scenarios\n\n### Scenario 1: Off-Season Vehicle Design Trade-off\nYou're an engineer on a race team designing next year's car. You are considering an engine that has **10% more peak power** and weighs **5% less** than last year's car. However, it is **4 inches wider**.\n- *Question:* Is this a good choice? How do mass, power, and track width / aero drag interact?\n\n### Scenario 2: In-Season Trackside Setup\nIt's the middle of the racing season at a race. Your driver comes off the track after qualifying and is having trouble getting comfortable. They are **0.5 seconds off pole position**.\n- *Question:* What do you change?\n\n### What Tools Will We Use?\n- **Analyzing telemetry data from real cars** (GPS latitude/longitude, longitudinal accel $a_x$, lateral accel $a_y$, speed vs. track station $s$)\n- **Mathematical models of vehicle behavior** + **ME 377 Custom Simulator, low-order models in MATLAB, etc.**"
                     }
                   ],
                   "strokes": []
