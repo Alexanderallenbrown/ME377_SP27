@@ -1,7 +1,7 @@
 {
   "courseId": "ME377_SP27",
   "courseTitle": "ME 377 — Vehicle Dynamics & Motorsport Engineering (SP27)",
-  "exportedAt": "2026-12-08T20:27:43.816Z",
+  "exportedAt": "2026-12-08T20:29:02.221Z",
   "iframePresets": [
     {
       "id": "preset-me377",
@@ -63,11 +63,11 @@
                       "id": "card-1796735251250",
                       "type": "markdown",
                       "title": "Notes",
-                      "x": 123,
-                      "y": 205,
-                      "w": 485,
-                      "h": 107,
-                      "content": "## Who is prof. Brown?\n\n### Where it began -> How I learned",
+                      "x": 219,
+                      "y": 212,
+                      "w": 372,
+                      "h": 98,
+                      "content": "# Who is prof. Brown?\n\n### Where it began -> How I learned",
                       "zIndex": 1
                     },
                     {
@@ -131,7 +131,7 @@
                       "y": 28,
                       "w": 474,
                       "h": 108,
-                      "content": "## Who is Prof Brown?\n- What is my relationship to vehicle dynamics now?",
+                      "content": "# Who is Prof Brown?\n- What is my relationship to vehicle dynamics now?",
                       "zIndex": 1
                     },
                     {
