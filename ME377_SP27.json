@@ -1,7 +1,7 @@
 {
   "courseId": "ME377_SP27",
   "courseTitle": "ME 377 — Vehicle Dynamics & Motorsport Engineering (SP27)",
-  "exportedAt": "2026-12-08T19:48:20.232Z",
+  "exportedAt": "2026-12-08T19:50:18.909Z",
   "iframePresets": [
     {
       "id": "preset-me377",
@@ -281,6 +281,17 @@
                       "w": 1262,
                       "h": 705,
                       "zIndex": 1
+                    },
+                    {
+                      "id": "card-1796759354692",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": 341,
+                      "y": 25,
+                      "w": 607,
+                      "h": 80,
+                      "content": "# ME377 Browser-Based Simulator (VDS10DOF)",
+                      "zIndex": 2
                     }
                   ],
                   "strokes": []
