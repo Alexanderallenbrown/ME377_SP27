@@ -1,7 +1,7 @@
 {
   "courseId": "ME377_SP27",
   "courseTitle": "ME 377 — Vehicle Dynamics & Motorsport Engineering (SP27)",
-  "exportedAt": "2026-12-08T13:35:58.263Z",
+  "exportedAt": "2026-12-08T13:37:36.872Z",
   "iframePresets": [
     {
       "id": "preset-me377",
@@ -96,21 +96,11 @@
                       "id": "w1m-s1-md",
                       "type": "markdown",
                       "title": "Goals & Course Scope",
-                      "x": 54,
-                      "y": 54,
-                      "w": 620,
-                      "h": 600,
+                      "x": 372,
+                      "y": 217,
+                      "w": 606,
+                      "h": 235,
                       "content": "# Week 1 Monday — ME 377: The Need For Speed\n\n### Goals for Today\n- Who is prof. Brown and why does this class exist?\n- What is this course about?\n- How will it be run?\n- What tools will we use?"
-                    },
-                    {
-                      "id": "w1m-s1-svg",
-                      "type": "svg",
-                      "title": "Coupled System: Driver, Track & Vehicle",
-                      "x": 644,
-                      "y": 305,
-                      "w": 520,
-                      "h": 340,
-                      "svgMarkup": "<svg viewBox=\"0 0 460 240\" class=\"w-full h-full\"><circle cx=\"95\" cy=\"36\" r=\"16\" stroke=\"#0f172a\" fill=\"#ffffff\" stroke-width=\"2.5\"/><line x1=\"95\" y1=\"52\" x2=\"95\" y2=\"92\" stroke=\"#0f172a\" stroke-width=\"2.5\"/><line x1=\"74\" y1=\"66\" x2=\"116\" y2=\"66\" stroke=\"#0f172a\" stroke-width=\"2.5\"/><line x1=\"95\" y1=\"92\" x2=\"76\" y2=\"118\" stroke=\"#0f172a\" stroke-width=\"2.5\"/><line x1=\"95\" y1=\"92\" x2=\"114\" y2=\"118\" stroke=\"#0f172a\" stroke-width=\"2.5\"/><text x=\"72\" y=\"134\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">DRIVER</text><path d=\"M 275,28 C 325,18 375,45 360,72 C 345,95 315,75 305,92 C 295,110 365,98 375,125 C 385,152 310,145 275,130 C 245,115 245,42 275,28 Z\" stroke=\"#475569\" fill=\"#f8fafc\" stroke-width=\"2.5\"/><text x=\"292\" y=\"85\" font-size=\"12\" font-weight=\"bold\" fill=\"#475569\">TRACK</text><rect x=\"125\" y=\"178\" width=\"210\" height=\"32\" rx=\"6\" stroke=\"#800000\" fill=\"#fdf2f2\" stroke-width=\"2.5\"/><polygon points=\"165,178 188,154 268,154 295,178\" stroke=\"#800000\" fill=\"#ffffff\" stroke-width=\"2.5\"/><circle cx=\"170\" cy=\"212\" r=\"16\" stroke=\"#0f172a\" fill=\"#e2e8f0\" stroke-width=\"3\"/><circle cx=\"290\" cy=\"212\" r=\"16\" stroke=\"#0f172a\" fill=\"#e2e8f0\" stroke-width=\"3\"/><text x=\"214\" y=\"198\" font-size=\"12\" font-weight=\"bold\" fill=\"#800000\">CAR</text><line x1=\"110\" y1=\"138\" x2=\"142\" y2=\"172\" stroke=\"#800000\" stroke-width=\"2.5\"/><polygon points=\"142,172 131,168 139,161\" fill=\"#800000\"/><line x1=\"325\" y1=\"172\" x2=\"325\" y2=\"144\" stroke=\"#800000\" stroke-width=\"2.5\"/><polygon points=\"325,144 320,154 330,154\" fill=\"#800000\"/><line x1=\"242\" y1=\"54\" x2=\"130\" y2=\"44\" stroke=\"#800000\" stroke-width=\"2.5\"/><polygon points=\"130,44 140,40 139,50\" fill=\"#800000\"/></svg>"
                     }
                   ],
                   "strokes": []
