@@ -1,7 +1,7 @@
 {
   "courseId": "ME377_SP27",
   "courseTitle": "ME 377 — Vehicle Dynamics & Motorsport Engineering (SP27)",
-  "exportedAt": "2026-12-09T16:54:20.648Z",
+  "exportedAt": "2026-12-09T17:19:52.391Z",
   "iframePresets": [
     {
       "id": "preset-me377",
@@ -763,8 +763,8 @@
                       "id": "card-1796778994812",
                       "type": "markdown",
                       "title": "Notes",
-                      "x": 1129,
-                      "y": 443,
+                      "x": 1099,
+                      "y": 448,
                       "w": 120,
                       "h": 80,
                       "content": "[source](https://www.printables.com/model/178470-string-potentiometer-from-heavy-duty-keychain-and)",
